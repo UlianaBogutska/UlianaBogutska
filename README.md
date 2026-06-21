@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Uliana! 👋
 
-<!--
-**UlianaBogutska/UlianaBogutska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student and an aspiring **Data Analyst** based in Ukraine. I am passionate about turning raw data into meaningful insights and interactive dashboards that help solve practical problems.
 
-Here are some ideas to get you started:
+Even though I am at the beginning of my professional career, I actively build hands-on experience through projects, practical assignments, and independent data challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+![SQL](https://img.shields.io/badge/SQL-003B5C?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+---
+
+### 📫 Connect with me
+
+I am open to internship and Junior Data Analyst opportunities!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uliana-bogutska-01187a2b7)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uliana.bogutska@gmail.com)
